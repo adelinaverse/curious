@@ -293,4 +293,47 @@ export const space: Card[] = [
       { label: "Great Pyramid of Giza", url: "https://webarchive.library.unt.edu/web/20150516081455/http://en.wikipedia.org/wiki/Great_Pyramid_of_Giza" },
     ],
   },
+  {
+    id: "black-hole-b-flat",
+    theme: "space",
+    truth: "established",
+    hook: "A black hole is singing a B-flat, 57 octaves below middle C.",
+    body: "In 2003, NASA's Chandra X-ray telescope saw ripples in the hot gas around a giant black hole in the Perseus galaxy cluster. They are sound waves, and their pitch works out to a B-flat 57 octaves below middle C. No human ear could ever hear it.",
+    deeper: [
+      { title: "A slow beat", body: "A single wave takes about 10 million years to pass." },
+      { title: "How far", body: "NASA put the Perseus cluster about 250 million light years from Earth." },
+      { title: "Who heard it", body: "The study was led by Andrew Fabian of the Institute of Astronomy in Cambridge." },
+    ],
+    learn: [
+      { step: "Sound in space?", body: "Most of space is too empty to carry sound. A galaxy cluster is different: it is filled with thin, hot gas that can carry pressure waves.", branches: ["What Chandra sees"] },
+    ],
+    quiz: [
+      { q: "Which note is the Perseus black hole 'singing'?", options: ["C sharp", "B flat", "A"], answer: 1, why: "Its sound waves match a B-flat 57 octaves below middle C." },
+    ],
+    sources: [
+      { label: "Chandra 'hears' a black hole, Spaceflight Now (NASA release)", url: "https://spaceflightnow.com/news/n0309/09blackhole/" },
+      { label: "Strange but true: black holes sing, Scientific American", url: "https://www.scientificamerican.com/article/strange-but-true-black-holes-sing/" },
+    ],
+  },
+  {
+    id: "raspberry-cloud",
+    theme: "space",
+    truth: "established",
+    hook: "A cloud near the heart of our galaxy holds the molecule that flavours raspberries.",
+    body: "In 2009, astronomers using the IRAM 30-metre telescope in Spain found ethyl formate in a vast cloud called Sagittarius B2. On Earth, this molecule helps give raspberries their taste. The cloud sits close to the centre of the Milky Way, about 26,000 light years away.",
+    deeper: [
+      { title: "A first in space", body: "The team also found n-propyl cyanide. Both molecules, with 11 and 12 atoms, were detected in space for the first time." },
+      { title: "Who found it", body: "Arnaud Belloche of the Max Planck Institute for Radio Astronomy in Bonn led the work." },
+    ],
+    learn: [
+      { step: "The paper", body: "The results appeared in Astronomy & Astrophysics in 2009.", branches: ["How we find molecules in space"] },
+    ],
+    quiz: [
+      { q: "Which fruit's flavour comes partly from ethyl formate?", options: ["Strawberry", "Raspberry", "Banana"], answer: 1, why: "Ethyl formate helps give raspberries their flavour." },
+    ],
+    sources: [
+      { label: "Complex organic molecules detected in interstellar space, Scientific American", url: "https://www.scientificamerican.com/blog/news-blog/complex-organic-molecules-detected-2009-04-22/" },
+      { label: "Belloche et al. 2009, Astronomy & Astrophysics", url: "https://www.aanda.org/10.1051/0004-6361/200811550" },
+    ],
+  },
 ];

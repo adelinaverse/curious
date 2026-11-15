@@ -303,4 +303,27 @@ export const sacred: Card[] = [
       { label: "Markowsky's misconceptions reviewed, goldennumber.net", url: "https://www.goldennumber.net/golden-ratio-misconceptions-by-george-markowsky-reviewed/?amp" },
     ],
   },
+  {
+    id: "hypogeum-resonance",
+    theme: "sacred",
+    truth: "speculative",
+    hook: "Did Stone Age builders tune an underground temple in Malta?",
+    body: "The Ħal Saflieni Hypogeum is a Neolithic complex of chambers carved into rock in Malta. In its so-called Oracle Room, researchers have measured strong resonances at low pitches, which they suggest would have suited chanting. The idea that the builders planned it for sound, or that the tones change the mind, is still unproven.",
+    deeper: [
+      { title: "The numbers", body: "A 2015 study by Paolo Debertolis and colleagues reported a double resonance at about 70 Hz and 114 Hz. Earlier reports gave figures of 110 to 111 Hz." },
+      { title: "The bigger claims", body: "Some say these tones affect brain activity in special ways. That idea rests on limited evidence and has not been firmly shown." },
+      { title: "Planned or lucky?", body: "The chambers were clearly shaped by hand. Whether their sound was designed, or a happy side effect of carving rooms in rock, nobody can say." },
+    ],
+    learn: [
+      { step: "A young field", body: "Archaeoacoustics studies how sound behaved in ancient places, from painted caves to stone circles.", branches: ["Stonehenge's sound"] },
+    ],
+    quiz: [
+      { q: "What is the resonant chamber in the Hypogeum called?", options: ["The Oracle Room", "The Bell Room", "The Moon Room"], answer: 0, why: "It is known as the Oracle Room, or Oracle Chamber." },
+      { q: "Is it proven that the builders designed the room for sound?", options: ["Yes", "No"], answer: 1, why: "The resonance is measured, but the builders' intent is unknown." },
+    ],
+    sources: [
+      { label: "Archaeoacoustic analysis of the Ħal Saflieni Hypogeum, Debertolis et al.", url: "https://core.ac.uk/display/83021126" },
+      { label: "Stone Age temple acoustics, The History Blog", url: "https://www.thehistoryblog.com/archives/4114" },
+    ],
+  },
 ];

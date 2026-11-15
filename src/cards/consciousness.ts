@@ -308,4 +308,50 @@ export const consciousness: Card[] = [
     ],
     sources: [{ label: "Benjamin Libet", url: "https://en.wikipedia.org/wiki/Benjamin_Libet" }],
   },
+  {
+    id: "edge-of-sleep",
+    theme: "consciousness",
+    truth: "established",
+    hook: "The first minute of sleep may be a creative sweet spot.",
+    body: "Thomas Edison was said to nap holding steel balls, waking when they dropped, to catch ideas at the edge of sleep. In 2021, a Paris team tested the idea with 103 people and a number puzzle with a hidden shortcut. Those who drifted briefly into the lightest stage of sleep were 2.7 times as likely to spot it.",
+    deeper: [
+      { title: "The bottle trick", body: "Volunteers rested for 20 minutes holding a light bottle. If they dozed off properly, it fell and woke them." },
+      { title: "Not too deep", body: "The boost vanished in people who went on into the next, deeper stage of sleep." },
+      { title: "A note of caution", body: "Psychologist John Kounios points out that this stage might go along with insight rather than cause it." },
+    ],
+    learn: [
+      { step: "Stage N1", body: "This first stage of sleep lasts only a few minutes and makes up about 5% of a night's sleep.", branches: ["Hypnagogia, the twilight state"] },
+      { step: "The paper", body: "Célia Lacaux, Delphine Oudiette and colleagues at the Paris Brain Institute published it in Science Advances in December 2021." },
+    ],
+    quiz: [
+      { q: "How much more likely were N1 sleepers to find the hidden rule than people who stayed awake?", options: ["About 1.2 times", "About 2.7 times", "About 10 times"], answer: 1, why: "They were 2.7 times as likely to spot the shortcut." },
+      { q: "What happened to people who slept more deeply?", options: ["They did even better", "The boost disappeared", "They solved it in a dream"], answer: 1, why: "The effect was gone in those who reached stage N2." },
+    ],
+    sources: [
+      { label: "How sleep may boost creativity, Science News", url: "https://www.sciencenews.org/article/sleep-creativity-neuroscience-brain" },
+      { label: "Little-known sleep stage may be creative sweet spot, Live Science", url: "https://www.livescience.com/little-known-sleep-stage-may-be-creative-sweet-spot" },
+    ],
+  },
+  {
+    id: "terminal-lucidity",
+    theme: "consciousness",
+    truth: "debated",
+    hook: "Some people with severe dementia suddenly become clear shortly before they die.",
+    body: "Families and carers have long described it: someone confused or unresponsive for months speaks clearly, knows their loved ones, then dies soon after. In 2009, Michael Nahm and Bruce Greyson named it terminal lucidity. Many witnesses report it, but nobody knows how it happens, and the evidence is mostly personal accounts.",
+    deeper: [
+      { title: "How common?", body: "Estimates vary. One hospital study in Korea found 6 cases among 151 deaths. A third of 45 palliative care volunteers in Canada said they had seen a case in the past year." },
+      { title: "Why it is debated", body: "Most evidence comes from memories and case reports, not measurements, and there are no brain studies of it yet. Some researchers wonder what it says about how mind and brain relate. Others expect an ordinary explanation to be found." },
+      { title: "Now being studied", body: "In 2018 the US National Institute on Aging called for research on it, and a study at NYU Langone began in 2022." },
+    ],
+    learn: [
+      { step: "A related term", body: "Paradoxical lucidity describes surprising moments of clarity in severe brain disease that are not tied to the time before death.", branches: ["Near-death experiences"] },
+    ],
+    quiz: [
+      { q: "Who coined the term terminal lucidity?", options: ["Freud and Jung", "Nahm and Greyson", "Sacks and Ramachandran"], answer: 1, why: "Michael Nahm and Bruce Greyson named it in 2009." },
+      { q: "What is most of the evidence based on?", options: ["Brain scans", "Witness accounts and case reports", "Blood tests"], answer: 1, why: "So far it rests mainly on reports from families, carers and clinicians." },
+    ],
+    sources: [
+      { label: "Terminal lucidity", url: "https://en.wikipedia.org/wiki/Terminal_lucidity" },
+    ],
+  },
 ];

@@ -304,4 +304,47 @@ export const history: Card[] = [
       { label: "Great Pyramid of Giza", url: "https://webarchive.library.unt.edu/web/20150516081455/http://en.wikipedia.org/wiki/Great_Pyramid_of_Giza" },
     ],
   },
+  {
+    id: "oxford-aztecs",
+    theme: "history",
+    truth: "established",
+    hook: "People were teaching at Oxford over 200 years before the Aztecs founded their capital.",
+    body: "There was already teaching in Oxford by 1096. The Mexica founded Tenochtitlan, the island city that became the Aztec capital, in 1325. The Spanish captured it in 1521, while Oxford simply carried on.",
+    deeper: [
+      { title: "Which Aztec date?", body: "The Aztec Empire as a great power began with an alliance of three cities in 1428, which makes the gap even wider." },
+      { title: "Not the oldest", body: "Bologna in Italy is usually counted as older still, with teaching from around 1088." },
+      { title: "Why it feels wrong", body: "We tend to file the Aztecs under 'ancient' and Oxford under 'old but modern'. Real timelines often overlap in ways that surprise us." },
+    ],
+    learn: [
+      { step: "Growing slowly", body: "Oxford grew from scattered teaching into a full university by 1249, when its first three halls were set up.", branches: ["How Tenochtitlan was built on a lake"] },
+    ],
+    quiz: [
+      { q: "When was Tenochtitlan founded?", options: ["1096", "1325", "1521"], answer: 1, why: "The Mexica founded it in 1325. Teaching at Oxford had begun by 1096." },
+    ],
+    sources: [
+      { label: "Oxford University is older than the Aztecs, Smithsonian", url: "https://www.smithsonianmag.com/smart-news/oxford-university-is-older-than-the-aztecs-1529607/" },
+    ],
+  },
+  {
+    id: "vikings-1021",
+    theme: "history",
+    truth: "established",
+    hook: "A storm on the Sun proved Vikings were in America in exactly 1021.",
+    body: "In 993 CE, a huge burst of radiation from the Sun left a clear marker in tree rings. Researchers found it in wood cut with metal tools at L'Anse aux Meadows in Newfoundland, then counted the rings out to the bark. The trees were felled in 1021, exactly 1,000 years before the study was published.",
+    deeper: [
+      { title: "Counting rings", body: "In the samples, 28 rings sat between the 993 marker and the bark. So the trees were cut 28 years later, in 1021." },
+      { title: "Metal blades", body: "The wood had been cut with metal tools, which were otherwise unknown in North America at the time. That points to the Norse." },
+      { title: "A rare signal", body: "Spikes like this are rare. Only two are known in the past 2,000 years, in 775 and 993." },
+    ],
+    learn: [
+      { step: "The team", body: "Margot Kuitems and Michael Dee of the University of Groningen published the result in the journal Nature in October 2021.", branches: ["The Vinland sagas"] },
+    ],
+    quiz: [
+      { q: "What gave the exact date?", options: ["A coin", "A solar storm recorded in tree rings", "A carved runestone"], answer: 1, why: "The 993 radiation spike let the team count tree rings to the year the wood was cut." },
+      { q: "How many rings separated the 993 marker from the bark?", options: ["8", "28", "128"], answer: 1, why: "993 plus 28 gives 1021." },
+    ],
+    sources: [
+      { label: "Ancient solar storm pinpoints Viking settlement in the Americas, National Geographic", url: "https://www.nationalgeographic.com/history/article/ancient-solar-storm-pinpoints-viking-settlement-americas-exactly-1000-years-ago" },
+    ],
+  },
 ];

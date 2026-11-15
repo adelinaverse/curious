@@ -298,4 +298,48 @@ export const knowledge: Card[] = [
     ],
     sources: [{ label: "Archimedes Palimpsest", url: "https://en.wikipedia.org/wiki/Archimedes_Palimpsest" }],
   },
+  {
+    id: "babylon-jupiter",
+    theme: "knowledge",
+    truth: "established",
+    hook: "Babylonian astronomers used an idea behind calculus 1,400 years before Europe.",
+    body: "On clay tablets from between 350 and 50 BCE, Babylonian astronomers worked out how far Jupiter moved across the sky. They plotted its speed against time and found the distance as the area of a trapezoid. Historian Mathieu Ossendrijver revealed this in 2016.",
+    deeper: [
+      { title: "Sixty days", body: "The tablets follow Jupiter for its first 60 days after it reappears in the night sky." },
+      { title: "The Oxford echo", body: "In the 1300s, scholars at Merton College, Oxford, used the same kind of reasoning, now called the mean speed theorem. They had been credited as the first." },
+      { title: "Uncertain dates", body: "The tablets were dug up without proper records, probably at Babylon, so their exact dates are hard to pin down." },
+    ],
+    learn: [
+      { step: "Area as distance", body: "If you draw speed on one axis and time on the other, the area under the line is the distance travelled. That is a key idea in calculus.", branches: ["How the Babylonians counted in sixties"] },
+      { step: "The paper", body: "Ossendrijver, of Humboldt University in Berlin, published the finding in Science on 29 January 2016." },
+    ],
+    quiz: [
+      { q: "What shape did the Babylonians use to find Jupiter's distance?", options: ["A circle", "A trapezoid", "A triangle"], answer: 1, why: "The area of a trapezoid under the speed line gave the distance moved." },
+    ],
+    sources: [
+      { label: "Ossendrijver, Science 2016 (PDF)", url: "https://userpage.fu-berlin.de/ossendrijver/ossendrijver-2016-science-all.pdf" },
+    ],
+  },
+  {
+    id: "nimrud-lens",
+    theme: "knowledge",
+    truth: "debated",
+    hook: "Is a 2,700-year-old piece of crystal the world's oldest lens?",
+    body: "In 1850, Austen Henry Layard dug up a polished oval of rock crystal in an Assyrian palace at Nimrud, in today's Iraq. It magnifies about three times. Whether anyone used it as a lens, or just as a shiny inlay, is still argued.",
+    deeper: [
+      { title: "The bold idea", body: "Italian scholar Giovanni Pettinato suggested it was part of an Assyrian telescope. Experts on Assyrian archaeology remain unconvinced." },
+      { title: "The cautious view", body: "The British Museum's notes suggest it was an inlay, perhaps from furniture, and say there is no evidence the Assyrians used lenses to see with." },
+      { title: "The numbers", body: "It is about 38 mm across and 23 mm thick, with a focal length of about 12 cm. It dates to roughly 750 to 710 BCE." },
+    ],
+    learn: [
+      { step: "Other uses", body: "It could also have served as a burning glass, focusing sunlight to start a fire.", branches: ["Ancient lenses and burning glasses"] },
+    ],
+    quiz: [
+      { q: "What is the Nimrud lens made of?", options: ["Glass", "Rock crystal", "Obsidian"], answer: 1, why: "It is ground and polished rock crystal, a clear form of quartz." },
+      { q: "Where is it kept today?", options: ["The British Museum", "The Louvre", "The Iraq Museum"], answer: 0, why: "It is in the British Museum in London." },
+    ],
+    sources: [
+      { label: "Nimrud lens", url: "https://en.wikipedia.org/wiki/Nimrud_lens" },
+    ],
+  },
 ];

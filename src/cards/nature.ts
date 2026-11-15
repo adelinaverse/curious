@@ -292,4 +292,50 @@ export const nature: Card[] = [
     ],
     sources: [{ label: "Wood frog", url: "https://en.wikipedia.org/wiki/Wood_frog" }],
   },
+  {
+    id: "rotifer-24000",
+    theme: "nature",
+    truth: "established",
+    hook: "A tiny animal frozen for 24,000 years woke up and started cloning itself.",
+    body: "In 2021, scientists reported reviving bdelloid rotifers from Siberian permafrost about 24,000 years old. The microscopic animals came from soil drilled near the Alazeya River. Once thawed, they began to reproduce with no need for a mate.",
+    deeper: [
+      { title: "Copies of themselves", body: "Bdelloid rotifers reproduce by parthenogenesis, making clones of themselves without mating." },
+      { title: "A freezing test", body: "In the lab, the team froze and thawed dozens of rotifers. They survived the ice crystals that formed as they slowly froze." },
+      { title: "Other long sleepers", body: "Nematode worms have been revived from permafrost over 30,000 years old, and campion plants were grown from 32,000-year-old seed tissue." },
+    ],
+    learn: [
+      { step: "The paper", body: "The study, by Lyubov Shmakova, Stas Malavin and colleagues, appeared in Current Biology in June 2021.", branches: ["Tardigrades, the other survivors"] },
+    ],
+    quiz: [
+      { q: "After thawing, how did the rotifers reproduce?", options: ["They could not", "Only in pairs", "Without a mate, by cloning"], answer: 2, why: "They reproduced by parthenogenesis, making copies of themselves." },
+      { q: "How old was the permafrost they came from?", options: ["About 2,400 years", "About 24,000 years", "About 2.4 million years"], answer: 1, why: "Radiocarbon dating put the soil at about 24,000 years old." },
+    ],
+    sources: [
+      { label: "Scientists revive tiny animals that spent 24,000 years in ice, Smithsonian", url: "https://www.smithsonianmag.com/smart-news/scientists-revive-tiny-animals-spent-24000-years-ice-180977928/" },
+      { label: "Frozen bdelloid rotifers brought back to life, Sci.News", url: "https://www.sci.news/biology/frozen-bdelloid-rotifers-siberian-permafrost-09745.html" },
+    ],
+  },
+  {
+    id: "zombie-ant-fungus",
+    theme: "nature",
+    truth: "established",
+    hook: "A fungus makes ants climb a plant, bite a leaf and hold on until they die.",
+    body: "Ophiocordyceps unilateralis infects carpenter ants. It drives them to climb to about 25 cm above the ground and clamp their jaws onto a leaf vein, often around noon. A stalk then grows from the ant's head and releases spores.",
+    deeper: [
+      { title: "Not the brain", body: "A 2017 study found fungal cells all through the ant's body, wrapping around and into its muscles, but none in the brain." },
+      { title: "An ancient bite", body: "A 48-million-year-old fossil leaf from Germany's Messel Pit shows the same dumbbell-shaped bite marks." },
+      { title: "First noticed", body: "The fungus was discovered by the naturalist Alfred Russel Wallace in 1859." },
+    ],
+    learn: [
+      { step: "The muscle study", body: "Maridel Fredericksen and colleagues published the finding in PNAS in November 2017.", branches: ["Other parasites that steer their hosts"] },
+    ],
+    quiz: [
+      { q: "Where did the 2017 study find no fungus?", options: ["The muscles", "The brain", "The legs"], answer: 1, why: "The fungus filled the body and surrounded the muscles, but was absent from the brain." },
+      { q: "How old is the fossil leaf with death-grip marks?", options: ["4,800 years", "48 million years", "480 million years"], answer: 1, why: "The Messel Pit leaf is about 48 million years old." },
+    ],
+    sources: [
+      { label: "Ophiocordyceps unilateralis", url: "https://en.wikipedia.org/wiki/Zombie_ant" },
+      { label: "How a fungus controls zombie ants, Why Evolution Is True", url: "https://whyevolutionistrue.com/2017/11/10/the-astounding-way-a-fungus-controls-the-brains-of-zombie-ants" },
+    ],
+  },
 ];

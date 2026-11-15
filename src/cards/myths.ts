@@ -169,4 +169,189 @@ export const myths: Card[] = [
     ],
     sources: [{ label: "Names of the days of the week", url: "https://en.wikipedia.org/wiki/Names_of_the_days_of_the_week" }],
   },
+  {
+    id: "griffin-fossils",
+    theme: "myths",
+    truth: "debated",
+    hook: "Did dinosaur bones in the Gobi give us the griffin?",
+    body: "Greek writers told of griffins guarding gold in the lands of the Scythians. In 2000, folklorist Adrienne Mayor suggested that gold seekers in Central Asia had found Protoceratops skeletons, beaked dinosaurs with four legs, and taken them for the real thing. In 2024, two palaeontologists argued that the idea does not hold up.",
+    deeper: [
+      { title: "The case for", body: "Mayor pointed to the beak, the four legs and the bony frill, which could pass for ears. Long shoulder blades might have suggested wings. She first raised the idea in 1989 and set it out in her book The First Fossil Hunters." },
+      { title: "The case against", body: "Mark Witton and Richard Hing of the University of Portsmouth note that Protoceratops fossils lie hundreds of kilometres from ancient gold sites, and no ancient text clearly describes such bones. They see the griffin as a blend of big cats and birds of prey." },
+      { title: "Griffin relics", body: "Medieval churches kept 'griffin claws' and 'griffin eggs'. These usually turned out to be the horns of other animals and ostrich eggs." },
+    ],
+    learn: [
+      { step: "Gold and guardians", body: "Around 200 CE the writer Aelian described griffins guarding gold. The Scythians, horse-riding peoples of the steppe, were often linked with these tales.", branches: ["Who were the Scythians?"] },
+      { step: "Meet Protoceratops", body: "It was a plant-eating dinosaur about 2 metres long that lived in what is now Mongolia and northern China, roughly 75 to 71 million years ago." },
+    ],
+    quiz: [
+      { q: "Which dinosaur did Adrienne Mayor link to the griffin?", options: ["Triceratops", "Protoceratops", "Velociraptor"], answer: 1, why: "She argued that Protoceratops skeletons in the Gobi looked like beaked, four-legged guardians." },
+      { q: "What did medieval 'griffin eggs' usually turn out to be?", options: ["Ostrich eggs", "Dinosaur eggs", "Carved stones"], answer: 0, why: "Church treasures sold as griffin eggs were usually ostrich eggs." },
+    ],
+    sources: [
+      { label: "Griffin Bones, American Museum of Natural History", url: "https://amnh.org/exhibitions/mythic-creatures/land/griffin-bones" },
+      { label: "Did a dinosaur fossil inspire the griffin myth? Medievalists.net", url: "https://www.medievalists.net/2024/06/dinosaur-fossil-griffin-myth/" },
+    ],
+  },
+  {
+    id: "pied-piper-1284",
+    theme: "myths",
+    truth: "debated",
+    hook: "The Pied Piper may remember a real day in 1284 when 130 children left Hamelin.",
+    body: "A note in a 14th-century chronicle says a piper led 130 children out of the German town of Hamelin in 1284, and they were never seen again. A church window from around 1300 seems to have shown the scene. Historians still argue about what really happened.",
+    deeper: [
+      { title: "Where are the rats?", body: "The earliest accounts have no rats at all. They were added to the story in a version from around 1559." },
+      { title: "Young settlers?", body: "Linguist Jürgen Udolph argued that the 'children' were young people who moved east to settle new lands. Surnames from Hamelin turn up later in eastern regions such as the Uckermark and Prignitz." },
+      { title: "Other ideas", body: "Others suggest plague, a drowning or landslide, an outbreak of dancing mania, or a pilgrimage or crusade. None has been proven." },
+    ],
+    learn: [
+      { step: "A town that remembered", body: "A Hamelin town record dated 1384 says it has been 100 years since the children left." },
+      { step: "The lost window", body: "Visitors described the stained-glass window for centuries before it was destroyed in 1660.", branches: ["The dancing plagues of medieval Europe"] },
+    ],
+    quiz: [
+      { q: "How many children does the old note say left Hamelin?", options: ["13", "130", "1,300"], answer: 1, why: "The chronicle note, and later inscriptions in the town, give 130 children." },
+      { q: "When were the rats added to the story?", options: ["Around 1300", "Around 1559", "In the 1800s"], answer: 1, why: "Rats first appear in a version from around 1559. Earlier accounts do not mention them." },
+    ],
+    sources: [
+      { label: "Pied Piper of Hamelin", url: "https://en.wikipedia.org/wiki/Pied_Piper_of_Hamelin" },
+    ],
+  },
+  {
+    id: "columbus-mermaids",
+    theme: "myths",
+    truth: "established",
+    hook: "Columbus wrote that he saw three mermaids, and that they were a letdown.",
+    body: "On his first voyage to the Americas, in January 1493, Christopher Columbus noted three mermaids rising out of the sea. They were, he wrote, not half as beautiful as they are painted. He had almost certainly seen manatees.",
+    deeper: [
+      { title: "Why the mix-up?", body: "Writer Washington Irving thought Columbus was eager to give everything in the New World a wonderful character, so he linked the animals to the sirens of old tales." },
+      { title: "The usual suspects", body: "Manatees, dugongs and the now-extinct Steller's sea cow are all thought to lie behind many sailors' mermaid stories." },
+    ],
+    learn: [
+      { step: "Read the log", body: "The sighting appears in the entry for 9 January 1493 in the journal of his first voyage.", branches: ["Mermaids in sailors' tales"] },
+    ],
+    quiz: [
+      { q: "What did Columbus most likely see?", options: ["Seals", "Manatees", "Dolphins"], answer: 1, why: "Historians agree his 'mermaids' were almost certainly manatees." },
+      { q: "How did Columbus describe the mermaids?", options: ["Singing sweetly", "Less beautiful than in paintings", "Covered in scales"], answer: 1, why: "He wrote that they were not half as beautiful as they are painted." },
+    ],
+    sources: [
+      { label: "Columbus mistakes manatees for mermaids, HISTORY", url: "https://history.com/this-day-in-history/columbus-mistakes-manatees-for-mermaids" },
+      { label: "Did Columbus really see mermaids? Europeana", url: "https://europeana.eu/en/blog/did-columbus-really-see-mermaids" },
+    ],
+  },
+  {
+    id: "golem-prague",
+    theme: "myths",
+    truth: "established",
+    hook: "The rabbi said to have made the Golem of Prague never mentions it.",
+    body: "Legend says Rabbi Judah Loew, who died in 1609, shaped a giant from clay to protect Prague's Jews. Yet nothing written by him or his contemporaries mentions a golem. Historians say the Prague version first appears in German-language stories by Jewish writers in the 1830s and 1840s.",
+    deeper: [
+      { title: "Truth and death", body: "In many versions the Hebrew word emet, meaning truth, brings the golem to life. Rub out the first letter and it reads met, meaning dead." },
+      { title: "The book that fixed it", body: "In 1909, Yudl Rosenberg published a book presented as an eyewitness account by Loew's son-in-law. Scholars see it as a literary invention, but it did much to shape the legend we know." },
+      { title: "Older golems", body: "The idea itself is far older. The Talmud describes Adam as a golem before he received a soul, and a 16th-century rabbi, Elijah of Chełm, was said to have made one." },
+    ],
+    learn: [
+      { step: "The attic", body: "Prague tradition says the golem's remains lie in the attic of the Old New Synagogue. When the attic was renovated in 1883, no golem was found." },
+      { step: "Told before it was written?", body: "Prague's Jewish Museum says the tale may have been told aloud long before it was printed. Historians generally see the Prague version as a 19th-century creation.", branches: ["Golems in Jewish folklore"] },
+    ],
+    quiz: [
+      { q: "Rubbing out one letter turns 'emet' (truth) into which word?", options: ["Met, meaning dead", "Mem, meaning water", "Emeth, meaning life"], answer: 0, why: "Remove the first letter of emet and you get met, which means dead." },
+      { q: "When did Rabbi Judah Loew die?", options: ["1509", "1609", "1709"], answer: 1, why: "He died in 1609, more than 200 years before the Prague golem story appears in print." },
+    ],
+    sources: [
+      { label: "Golem", url: "https://en.wikipedia.org/wiki/Golem" },
+      { label: "The Golem of Prague, Jewish Museum in Prague", url: "https://www.jewishmuseum.cz/novinka/the-golem-of-prague-the-legend-of-rabbi-loew-s-creation" },
+    ],
+  },
+  {
+    id: "new-england-vampires",
+    theme: "myths",
+    truth: "established",
+    hook: "In 1892, a New England town dug up a young woman to stop a vampire.",
+    body: "Mercy Brown died of consumption, the old name for tuberculosis, in Exeter, Rhode Island, in January 1892. When her brother was ill too, neighbours feared the dead were draining the living. Her body was exhumed and her heart was burned.",
+    deeper: [
+      { title: "Not a one-off", body: "Mercy's case was the last famous one in a wider panic. Across Rhode Island, Connecticut, Massachusetts and Vermont, families exhumed relatives during tuberculosis outbreaks in the late 1700s and 1800s." },
+      { title: "JB 55", body: "In Griswold, Connecticut, a coffin lid marked 'JB 55' in tacks was found in 1990. DNA research later identified the man as John Barber, who died in 1843 aged 55." },
+      { title: "A link to Dracula", body: "Some scholars think Bram Stoker read about Mercy in the newspapers, and that she helped inspire the character of Lucy in Dracula." },
+    ],
+    learn: [
+      { step: "Why people feared it", body: "Tuberculosis often moved through a family one person after another. To grieving families, that pattern could look like the dead pulling the living after them.", branches: ["Folk beliefs about the dead"] },
+    ],
+    quiz: [
+      { q: "What did the townspeople burn?", options: ["Her coffin", "Her heart", "Her house"], answer: 1, why: "Mercy's heart and liver were burned after the exhumation." },
+      { q: "Which disease lay behind the panic?", options: ["Tuberculosis", "Smallpox", "Cholera"], answer: 0, why: "Tuberculosis, then called consumption, was sweeping through families in the region." },
+    ],
+    sources: [
+      { label: "Mercy Brown vampire incident", url: "https://en.wikipedia.org/wiki/Mercy_Brown_vampire_incident" },
+      { label: "New England vampire panic", url: "https://en.wikipedia.org/wiki/New_England_vampire_panic" },
+    ],
+  },
+  {
+    id: "el-dorado-raft",
+    theme: "myths",
+    truth: "established",
+    hook: "El Dorado was not a city of gold. It was a man covered in it.",
+    body: "El Dorado means 'the golden one'. Among the Muisca of Colombia, a new ruler was coated in gold dust, taken on a reed raft to the middle of Lake Guatavita and washed it off in the water, while people threw gold offerings into the lake. Tales of the ritual grew into a legend of a lost golden city.",
+    deeper: [
+      { title: "The golden raft", body: "In 1969, a farmer found a small gold raft in a cave near Pasca. It shows the ceremony, with eleven human figures, and is about 19.5 cm long. It is now in the Gold Museum in Bogotá." },
+      { title: "Draining the lake", body: "In the late 1500s, a Bogotá merchant reportedly used about 8,000 workers to lower the lake by around 60 feet. Later attempts followed, but found little. The lake has been legally protected since 1965." },
+      { title: "Not pure gold", body: "The raft is about 65% gold, 16% silver and 19% copper. Charcoal from its mould has been dated to between 1295 and 1410 CE." },
+    ],
+    learn: [
+      { step: "The lake", body: "Lake Guatavita lies in Cundinamarca, in the Colombian Andes, and is up to 125 metres deep.", branches: ["Who were the Muisca?"] },
+    ],
+    quiz: [
+      { q: "Where is the Muisca gold raft kept?", options: ["The Prado", "The Gold Museum in Bogotá", "The British Museum"], answer: 1, why: "The Bank of the Republic bought it, and it is shown at the Gold Museum in Bogotá." },
+      { q: "Besides gold, what is the raft made of?", options: ["Silver and copper", "Tin and lead", "Nothing else"], answer: 0, why: "It is an alloy of gold with silver and copper." },
+    ],
+    sources: [
+      { label: "Lake Guatavita", url: "https://en.wikipedia.org/wiki/Lake_Guatavita" },
+      { label: "Muisca raft", url: "https://en.wikipedia.org/wiki/Muisca_raft" },
+    ],
+  },
+  {
+    id: "hanging-gardens-nineveh",
+    theme: "myths",
+    truth: "debated",
+    hook: "The Hanging Gardens of Babylon may not have been in Babylon.",
+    body: "No Babylonian text mentions the famous gardens, and no clear trace has been found at Babylon. Oxford scholar Stephanie Dalley argues they were built at Nineveh by the Assyrian king Sennacherib, and that later writers mixed up the two cities. Others think the gardens may be partly or wholly a story.",
+    deeper: [
+      { title: "Silent witnesses", body: "Herodotus, who wrote about Babylon at length, never mentions them. The earliest known mention comes from Berossus, a Babylonian priest writing around 290 BCE." },
+      { title: "Water screws", body: "Dalley points to Sennacherib's own inscriptions, which describe making and using screws to raise water. That could have lifted water up the garden's terraces, centuries before Archimedes." },
+      { title: "A picture in stone", body: "A carved wall panel from the palace of Sennacherib's grandson, Ashurbanipal, shows a lush garden at Nineveh. It is in the British Museum." },
+    ],
+    learn: [
+      { step: "Three views", body: "Scholars tend to fall into three camps: the gardens were legend, they stood at Babylon and were lost, or they were Sennacherib's garden at Nineveh." },
+      { step: "Read the case", body: "Dalley set out her argument in The Mystery of the Hanging Garden of Babylon, published in 2013.", branches: ["The Seven Wonders of the Ancient World"] },
+    ],
+    quiz: [
+      { q: "Which city does Stephanie Dalley propose for the gardens?", options: ["Ur", "Nineveh", "Persepolis"], answer: 1, why: "She argues they were Sennacherib's gardens at Nineveh, in today's northern Iraq." },
+      { q: "Which Greek historian never mentions the gardens?", options: ["Herodotus", "Strabo", "Diodorus"], answer: 0, why: "Herodotus described Babylon in detail but says nothing of the gardens." },
+    ],
+    sources: [
+      { label: "Hanging Gardens of Babylon", url: "https://en.wikipedia.org/wiki/Hanging_Gardens" },
+      { label: "Stephanie Dalley", url: "https://en.wikipedia.org/wiki/Stephanie_Dalley" },
+    ],
+  },
+  {
+    id: "beowulf-fire",
+    theme: "myths",
+    truth: "established",
+    hook: "The only copy of Beowulf nearly burned in 1731.",
+    body: "Everything we know of Beowulf, the great Old English tale of a hero and his monsters, comes from one manuscript, written around the year 1000. In 1731 a fire swept through the library that held it, and its pages were scorched at the edges. Some words that later crumbled away survive only in copies made in the 1780s.",
+    deeper: [
+      { title: "The book that holds it", body: "The manuscript is known as the Nowell Codex, after Laurence Nowell, whose name is on its first page. It also holds the poem Judith and three prose works." },
+      { title: "Slow damage", body: "No serious repair was tried until the 1800s. By then the burnt margins had crumbled beyond saving." },
+      { title: "Where it is now", body: "It sits in the British Library as Cotton MS Vitellius A XV, a shelf mark from the library of Sir Robert Cotton." },
+    ],
+    learn: [
+      { step: "Thorkelin's copies", body: "The scholar Thorkelin had two transcripts made in 1786 and 1787, after the fire but before the edges crumbled further.", branches: ["What happens in Beowulf?"] },
+    ],
+    quiz: [
+      { q: "When did the fire damage the Beowulf manuscript?", options: ["1666", "1731", "1940"], answer: 1, why: "A fire partly destroyed the Cotton library in 1731." },
+      { q: "How many medieval copies of Beowulf survive?", options: ["One", "Three", "Dozens"], answer: 0, why: "The Nowell Codex holds the only copy." },
+    ],
+    sources: [
+      { label: "Nowell Codex", url: "https://en.wikipedia.org/wiki/Nowell_Codex" },
+    ],
+  },
 ];

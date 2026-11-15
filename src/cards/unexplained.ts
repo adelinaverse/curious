@@ -300,4 +300,25 @@ export const unexplained: Card[] = [
     ],
     sources: [{ label: "Bloop", url: "https://www.wikiwand.com/en/Bloop" }],
   },
+  {
+    id: "hessdalen-lights",
+    theme: "unexplained",
+    truth: "debated",
+    hook: "In one Norwegian valley, balls of light have floated in the sky for decades.",
+    body: "In the Hessdalen valley in central Norway, bright white, yellow or red lights appear by day and night, lasting from a few seconds to over an hour. In the early 1980s they were seen up to 20 times a week. Scientists have watched them with instruments since 1998, and still disagree about what they are.",
+    deeper: [
+      { title: "The theories", body: "Ideas include burning dust from the valley's rocks, a glowing 'dusty plasma', electricity from quartz under strain, and the valley acting as a giant natural battery with the river running between its sides." },
+      { title: "The ordinary ones", body: "Some sightings turn out to be aircraft, car headlights, mirages, or stars and planets. The rest remain unexplained." },
+      { title: "Watched, not just seen", body: "Project Hessdalen began in 1983, and an automatic measuring station has watched the valley since 1998." },
+    ],
+    learn: [
+      { step: "Still glowing", body: "Sightings have fallen since the 1980s, to around 10 to 20 a year.", branches: ["Ball lightning"] },
+    ],
+    quiz: [
+      { q: "When did Hessdalen sightings peak?", options: ["The 1930s", "The early 1980s", "The 2010s"], answer: 1, why: "From late 1981 to mid-1984 the lights were seen 15 to 20 times a week." },
+    ],
+    sources: [
+      { label: "Hessdalen lights", url: "https://en.wikipedia.org/wiki/Hessdalen_lights" },
+    ],
+  },
 ];
