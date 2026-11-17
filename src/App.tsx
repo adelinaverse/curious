@@ -11,7 +11,6 @@ import { You } from './components/You';
 import { Share } from './components/Share';
 import { SignIn } from './components/SignIn';
 import { Gate } from './components/Gate';
-import { supabase } from './lib/supabase';
 import { useAccount } from './lib/account';
 import { LINK_ERROR } from './lib/supabase';
 
@@ -114,7 +113,7 @@ export default function App() {
   const byId = (id: string) => cards.find(c => c.id === id)!;
   const sessionOver = sessionCount >= SESSION_SIZE || !current;
   // Free preview: one full session. After that, a free account unlocks the feed and games.
-  const gated = !!supabase && !account.signedIn && p.seen.length >= FREE_CARDS;
+  const gated = account.online === true && !account.signedIn && p.seen.length >= FREE_CARDS;
   if (gated && !gateLogged.current) {
     gateLogged.current = true;
     track('gate', { value: { seen: p.seen.length } });

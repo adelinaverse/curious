@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import type { Session } from '@supabase/supabase-js';
-import { ARRIVED_FROM_LINK, supabase } from './supabase';
+import { ARRIVED_FROM_LINK, SUPABASE_ANON_KEY, SUPABASE_URL, supabase } from './supabase';
 import { visitorId } from './analytics';
 import { themes, type ThemeId } from '../content';
 import type { Progress } from '../store';
@@ -74,6 +74,18 @@ export function useAccount(p: Progress, setP: (fn: (p: Progress) => Progress) =>
   const [profile, setProfile] = useState<Profile | null>(null);
   const [justSignedIn, setJustSignedIn] = useState(false);
   const [ready, setReady] = useState(false);
+  // Is the database reachable? If not (for example paused), the sign-up wall stays down so nobody gets stuck.
+  const [online, setOnline] = useState<boolean | null>(null);
+  useEffect(() => {
+    if (!supabase) return setOnline(false);
+    const ctrl = new AbortController();
+    const t = window.setTimeout(() => ctrl.abort(), 5000);
+    fetch(`${SUPABASE_URL}/auth/v1/health`, { headers: { apikey: SUPABASE_ANON_KEY }, signal: ctrl.signal })
+      .then(r => setOnline(r.ok))
+      .catch(() => setOnline(false))
+      .finally(() => window.clearTimeout(t));
+    return () => ctrl.abort();
+  }, []);
   const synced = useRef(false);
   const latest = useRef(p);
   latest.current = p;
@@ -129,6 +141,7 @@ export function useAccount(p: Progress, setP: (fn: (p: Progress) => Progress) =>
   return {
     signedIn: !!session,
     ready,
+    online,
     email: session?.user.email ?? null,
     profile,
     justSignedIn,
