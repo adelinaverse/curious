@@ -338,4 +338,24 @@ export const nature: Card[] = [
       { label: "How a fungus controls zombie ants, Why Evolution Is True", url: "https://whyevolutionistrue.com/2017/11/10/the-astounding-way-a-fungus-controls-the-brains-of-zombie-ants" },
     ],
   },
+  {
+    id: "arctic-tern",
+    theme: "nature",
+    truth: "established",
+    hook: "In its lifetime, an Arctic tern may fly as far as three trips to the Moon and back.",
+    body: "Arctic terns breed in the far north, then fly to Antarctica and back every year. When scientists tracked 11 of them in 2010, the birds averaged about 70,000 kilometres a year. Over a life of around 30 years, that adds up to some 2.4 million kilometres.",
+    deeper: [
+      { title: "Tiny trackers", body: "The birds carried geolocators weighing about 1.4 grams." },
+      { title: "Two routes south", body: "Some birds flew down the coast of Africa, others along South America, before reaching the Antarctic. On the way back north they covered about 520 kilometres a day." },
+    ],
+    learn: [
+      { step: "The record holder", body: "One bird in the study flew about 81,600 kilometres in a single year's round trip.", branches: ["How birds find their way"] },
+    ],
+    quiz: [
+      { q: "Where do Arctic terns spend the northern winter?", options: ["The Sahara", "Antarctic waters", "The Amazon"], answer: 1, why: "They fly to the Antarctic, where it is summer, then return north to breed." },
+    ],
+    sources: [
+      { label: "Migration of Arctic terns can reach 50,000 miles per year, Yale E360", url: "https://e360.yale.edu/digest/migration-of-arctic-terns-can-reach-50000-miles-per-year" },
+    ],
+  },
 ];

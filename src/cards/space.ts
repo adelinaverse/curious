@@ -336,4 +336,24 @@ export const space: Card[] = [
       { label: "Belloche et al. 2009, Astronomy & Astrophysics", url: "https://www.aanda.org/10.1051/0004-6361/200811550" },
     ],
   },
+  {
+    id: "mercury-closest",
+    theme: "space",
+    truth: "established",
+    hook: "On average, the closest planet to Earth is Mercury, not Venus.",
+    body: "Venus comes closest to us of any planet, but it also swings far away to the other side of the Sun. In 2019, three engineers worked out the average distance over time. Mercury is on average about 1.04 times the Earth to Sun distance from us, while Venus is about 1.14.",
+    deeper: [
+      { title: "Closest to everyone", body: "Because Mercury's orbit is so small, it never strays far from the Sun. That makes it, on average, the nearest planet to every other planet in the solar system, even Neptune." },
+      { title: "Checked by simulation", body: "The authors, Tom Stockman, Gabriel Monroe and Samuel Cordner, tested their method against a simulation of 10,000 years of planetary motion. The results agreed to within 1%." },
+    ],
+    learn: [
+      { step: "Where the old answer came from", body: "The usual method subtracts one orbit's size from another. That only gives the closest approach, not the average.", branches: ["Scale of the solar system"] },
+    ],
+    quiz: [
+      { q: "Which planet is, on average, closest to Earth?", options: ["Venus", "Mars", "Mercury"], answer: 2, why: "Averaged over time, Mercury stays nearer to us than Venus does." },
+    ],
+    sources: [
+      { label: "Venus is not Earth's closest neighbor, Physics Today", url: "https://physicstoday.aip.org/opinion/venus-is-not-earths-closest-neighbor" },
+    ],
+  },
 ];

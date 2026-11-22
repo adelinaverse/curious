@@ -326,4 +326,49 @@ export const sacred: Card[] = [
       { label: "Stone Age temple acoustics, The History Blog", url: "https://www.thehistoryblog.com/archives/4114" },
     ],
   },
+  {
+    id: "girih-quasicrystals",
+    theme: "sacred",
+    truth: "established",
+    hook: "Islamic tile makers drew patterns in 1453 that Western maths only described in the 1970s.",
+    body: "A shrine in Isfahan, Iran, built in 1453, is covered in a pattern that almost never repeats, yet is perfectly ordered. In 2007, physicists Peter Lu and Paul Steinhardt showed it is nearly identical to a Penrose tiling, a kind of pattern described by mathematician Roger Penrose in the 1970s. Such patterns were only found in real crystals in 1984.",
+    deeper: [
+      { title: "Five tiles", body: "The designs can be built from five shapes, called girih tiles, including a hexagon, a bow tie and a rhombus. Lu thinks craftsmen may have used them as templates, though no actual tile set has been found." },
+      { title: "Almost perfect", body: "The pattern on the Darb-i Imam shrine has a few flaws. Lu said they could be fixed by flipping just a few tiles." },
+      { title: "Did they know?", body: "It is unclear whether the artisans understood the deep maths or found it through craft and intuition. Either way, the method seems to date back to around the 1200s." },
+    ],
+    learn: [
+      { step: "How it was noticed", body: "Lu was travelling in Uzbekistan when he saw ten-fold patterns on buildings. He then searched thousands of photos and found the Isfahan shrine.", branches: ["The Sri Yantra"] },
+      { step: "Ordered but never repeating", body: "Normal wallpaper repeats if you slide it along. A quasicrystal pattern never repeats exactly, yet follows strict rules everywhere." },
+    ],
+    quiz: [
+      { q: "In which city is the Darb-i Imam shrine?", options: ["Cairo", "Isfahan", "Granada"], answer: 1, why: "The shrine was built in Isfahan, Iran, in 1453." },
+    ],
+    sources: [
+      { label: "Islamic quasicrystals predate Penrose tiles, Physics World", url: "https://physicsworld.com/a/islamic-quasicrystals-predate-penrose-tiles/" },
+      { label: "Medieval mosaics foreshadow modern maths, Nature News", url: "https://www.nature.com/news/2007/070219/full/news070219-9.html" },
+    ],
+  },
+  {
+    id: "angkor-wat-numbers",
+    theme: "sacred",
+    truth: "debated",
+    hook: "Do the distances at Angkor Wat spell out the ages of the Hindu cosmos?",
+    body: "In 1976, a team of researchers measured Angkor Wat in the old Khmer unit called the hat, about 43.5 centimetres. They reported lengths of about 440, 867, 1,296 and 1,734 hat along its main approach. Some see in these an echo of the four Hindu ages of the world, which last 432,000, 864,000, 1,296,000 and 1,728,000 years.",
+    deeper: [
+      { title: "A year in stone", body: "The researchers also reported that the axes of the central tower add up to about 365.37 hat, close to the number of days in a year." },
+      { title: "Lit by the equinox", body: "The team, Stencel, Gifford and Morón, published their study in the journal Science. They found the Sun lines up with the western entrance on the equinoxes and solstices." },
+      { title: "The sceptic's view", body: "A building has many possible measurements, so some may match meaningful numbers by chance. The researchers admitted some of their figures were slightly off, perhaps from human error, erosion or sinking." },
+    ],
+    learn: [
+      { step: "Who built it", body: "Angkor Wat was built in the 1100s for King Suryavarman II, who reigned from 1113 to 1150. It was dedicated to Vishnu.", branches: ["The shadow serpent at Chichen Itza"] },
+      { step: "The four ages", body: "Hindu texts describe the Krita, Treta, Dvapara and Kali ages, each shorter than the last. Kali, the age we are said to live in, lasts 432,000 years." },
+    ],
+    quiz: [
+      { q: "Roughly how long is a hat, the old Khmer unit of length?", options: ["4 centimetres", "43.5 centimetres", "4 metres"], answer: 1, why: "The researchers used a hat of about 0.435 metres." },
+    ],
+    sources: [
+      { label: "Subhash Kak, The solar numbers in Angkor Wat (arXiv)", url: "https://arxiv.org/pdf/physics/9811040" },
+    ],
+  },
 ];

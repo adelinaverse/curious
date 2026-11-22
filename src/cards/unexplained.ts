@@ -321,4 +321,46 @@ export const unexplained: Card[] = [
       { label: "Hessdalen lights", url: "https://en.wikipedia.org/wiki/Hessdalen_lights" },
     ],
   },
+  {
+    id: "rongorongo-dating",
+    theme: "unexplained",
+    truth: "debated",
+    hook: "Easter Island may have invented writing on its own, and no one can read it.",
+    body: "Rongorongo is a script of tiny carved signs found only on Rapa Nui, or Easter Island. Only 27 objects carrying it survive, and none of them is on the island today. In 2024, a team dated one tablet's wood to a tree felled between 1493 and 1509, long before Europeans arrived in the 1720s.",
+    deeper: [
+      { title: "The case for", body: "If islanders carved the tablet soon after the tree was cut, they had writing before any contact with Europe. Lead researcher Silvia Ferrara said the date supports the idea that the signs were invented independently." },
+      { title: "The case against", body: "The wood comes from a tree that did not grow on the island, possibly from southern Africa. It may have washed ashore as driftwood, so the carving could be much younger than the tree." },
+    ],
+    learn: [
+      { step: "Very rare", body: "Writing seems to have been invented from scratch only a handful of times in human history, for example in Mesopotamia, China and Mesoamerica. That is why this question matters so much.", branches: ["The first writing was receipts"] },
+      { step: "Still unread", body: "No one has deciphered rongorongo. Four of the tablets are kept in Rome, and the other three tested there were made from trees cut in the 1700s or 1800s." },
+    ],
+    quiz: [
+      { q: "How many rongorongo objects survive?", options: ["About 27", "About 270", "About 2,700"], answer: 0, why: "Only 27 examples of the script are known." },
+    ],
+    sources: [
+      { label: "Rapa Nui's rongorongo tablets in Rome radiocarbon dated, Archaeology", url: "https://archaeology.org/news/2024/02/09/240212-rongorongo-tablet-glyph/" },
+    ],
+  },
+  {
+    id: "sailing-stones",
+    theme: "unexplained",
+    truth: "established",
+    hook: "Rocks in Death Valley slide across a dry lake on their own. In 2013, scientists finally saw how.",
+    body: "For decades, people found long trails behind rocks on Racetrack Playa, but no one had ever seen them move. In December 2013, a shallow pond covered the lakebed and froze into thin sheets of ice. As the ice broke up in light winds, it pushed the rocks along, and GPS units recorded every metre.",
+    deeper: [
+      { title: "Windowpane ice", body: "The ice panels were less than 5 millimetres thick. A breeze of about 3 to 5 metres per second was enough to drive them." },
+      { title: "Slow but strong", body: "The rocks moved about 2 to 6 metres a minute. Some rocks on the playa weigh as much as 320 kilograms, and one movement carried rocks more than 60 metres." },
+    ],
+    learn: [
+      { step: "The team", body: "Scripps scientist Richard Norris led the study with James Norris and planetary scientist Ralph Lorenz. They fitted 15 rocks with GPS and published in 2014.", branches: ["Other natural mysteries solved"] },
+      { step: "Why it was missed", body: "The right mix of water, ice, sun and wind is rare, and the moves can last just seconds to a few minutes. People were simply never there at the right moment." },
+    ],
+    quiz: [
+      { q: "What pushes the sailing stones?", options: ["Magnetism", "Thin sheets of ice moved by wind", "Earthquakes"], answer: 1, why: "Breaking ice panels, driven by light winds, shove the rocks across the wet mud." },
+    ],
+    sources: [
+      { label: "Mystery solved: sailing stones of Death Valley, National Park Service", url: "https://nps.gov/deva/learn/news/racetrack.htm" },
+    ],
+  },
 ];

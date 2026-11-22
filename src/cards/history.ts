@@ -347,4 +347,25 @@ export const history: Card[] = [
       { label: "Ancient solar storm pinpoints Viking settlement in the Americas, National Geographic", url: "https://www.nationalgeographic.com/history/article/ancient-solar-storm-pinpoints-viking-settlement-americas-exactly-1000-years-ago" },
     ],
   },
+  {
+    id: "tollense-battle",
+    theme: "history",
+    truth: "established",
+    hook: "A single bone in a German riverbank led to Europe's oldest known battlefield.",
+    body: "In 1996, a volunteer spotted an arm bone with a flint arrowhead stuck in it, in the bank of the Tollense river at low water. Digging since then has uncovered the remains of around 140 people from a battle fought 3,200 to 3,300 years ago. Archaeologists think perhaps 4,000 warriors took part.",
+    deeper: [
+      { title: "The weapons", body: "Diggers have found bronze and flint arrowheads, wooden clubs, spears and knives. So far, no swords." },
+      { title: "How many died", body: "Estimates for the dead range from about 750 to more than 1,000. Most of those found were men aged 20 to 40." },
+    ],
+    learn: [
+      { step: "Where it is", body: "The valley lies in northern Germany, about 140 kilometres north of Berlin. Systematic excavation began in 2007.", branches: ["The Bronze Age collapse"] },
+      { step: "Bones by the thousand", body: "By 2018, researchers had recovered about 13,000 bone fragments from the riverbanks." },
+    ],
+    quiz: [
+      { q: "What first revealed the Tollense battlefield?", options: ["A buried sword", "An arm bone with an arrowhead in it", "A carved stone"], answer: 1, why: "In 1996, a volunteer found a humerus pierced by a flint arrowhead." },
+    ],
+    sources: [
+      { label: "Tollense valley battlefield, Wikipedia", url: "https://en.wikipedia.org/wiki/Tollense_valley_battlefield" },
+    ],
+  },
 ];

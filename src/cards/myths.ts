@@ -354,4 +354,71 @@ export const myths: Card[] = [
       { label: "Nowell Codex", url: "https://en.wikipedia.org/wiki/Nowell_Codex" },
     ],
   },
+  {
+    id: "king-arthur-real",
+    theme: "myths",
+    truth: "debated",
+    hook: "Was King Arthur a real person?",
+    body: "Arthur first appears clearly in a Welsh history written around 828, about 300 years after he is supposed to have lived. There he is a war leader who wins twelve battles, not yet a king. Some historians have argued for a real man behind the legend, but most specialists today doubt it.",
+    deeper: [
+      { title: "The case for", body: "Historians such as Leslie Alcock and John Morris argued in the 1970s that a real British war leader around 500 CE could lie behind the stories. A few scholars still make that case." },
+      { title: "The case against", body: "The monk Gildas wrote about the Battle of Badon in the 500s, yet never names Arthur. In 1977 the historian David Dumville wrote that there is no historical evidence about Arthur, and many now agree." },
+      { title: "The king is born", body: "Geoffrey of Monmouth's history of around 1136 was the first to call Arthur a king of the Britons. Much of that book is now seen as fiction." },
+    ],
+    learn: [
+      { step: "A passing mention", body: "An old Welsh poem, Y Gododdin, praises a warrior but says he was no Arthur. It may be the earliest reference, but the poem is hard to date.", branches: ["Where Merlin came from"] },
+      { step: "Badon and Camlann", body: "A later Welsh chronicle dates Arthur's victory at Badon to 516 and his death at Camlann to 537. Most scholars place Badon closer to 500." },
+    ],
+    quiz: [
+      { q: "Which early writer describes the Battle of Badon but never names Arthur?", options: ["Gildas", "Geoffrey of Monmouth", "Thomas Malory"], answer: 0, why: "Gildas wrote in the 500s, close to the time, and his silence is a key point for sceptics." },
+    ],
+    sources: [
+      { label: "Historicity of King Arthur, Wikipedia", url: "https://en.wikipedia.org/wiki/Historicity_of_King_Arthur" },
+    ],
+  },
+  {
+    id: "scythian-amazons",
+    theme: "myths",
+    truth: "established",
+    hook: "The Amazons of Greek myth had real counterparts, buried with their weapons.",
+    body: "Greek writers told of fierce warrior women from the lands north of the Black Sea. Archaeologists digging graves of the Scythians, nomads from those same lands, have found that about a third of the women were buried with weapons. DNA testing showed that many graves once assumed to be men's were women's.",
+    deeper: [
+      { title: "Three generations", body: "In 2019, archaeologists near the village of Devitsa in Russia's Voronezh region opened a tomb of four women from the 300s BCE. The youngest was about 12 or 13. The oldest, aged around 45 to 50, wore a gold headdress and was buried with an iron dagger." },
+      { title: "Riding to war", body: "One woman in her twenties in that tomb was laid out as if riding a horse, with two spears beside her." },
+    ],
+    learn: [
+      { step: "What Herodotus said", body: "Writing around 450 BCE, the Greek historian Herodotus described Scythian women who rode and fought on horseback.", branches: ["Other myths with real roots"] },
+      { step: "The breast myth", body: "A famous story says Amazons removed one breast to shoot better. Historian Adrienne Mayor notes this came from a Greek writer's made-up explanation of the name, not from evidence." },
+    ],
+    quiz: [
+      { q: "Roughly how many Scythian women's burials found so far include weapons?", options: ["One in a hundred", "About one in three", "Nearly all"], answer: 1, why: "About a third, according to historian Adrienne Mayor." },
+    ],
+    sources: [
+      { label: "The fierce Amazons were more than just a myth, National Geographic", url: "https://www.nationalgeographic.com/history/world-history-magazine/article/fierce-amazons-more-than-myth-real" },
+      { label: "Tomb containing three generations of Amazon warrior women, Smithsonian", url: "https://www.smithsonianmag.com/smart-news/tomb-containing-three-generations-amazon-warrior-women-unearthed-russia-180973877/" },
+    ],
+  },
+  {
+    id: "flying-dutchman-mirage",
+    theme: "myths",
+    truth: "debated",
+    hook: "The Flying Dutchman, a ghost ship seen floating above the sea, may be a trick of the air.",
+    body: "Sailors have long told of a phantom ship that hovers over the horizon and can never reach port. A rare mirage called a Fata Morgana can make real, distant ships look stretched, stacked and lifted into the sky. Many think it explains the legend, though no one can prove what any single sailor saw.",
+    deeper: [
+      { title: "How the mirage works", body: "It happens when a layer of warm air sits on top of colder air near the sea. Light bends as it passes through, and the layers act like a lens, painting distorted images above the horizon." },
+      { title: "A land that wasn't there", body: "In 1906, Robert Peary claimed to see land north of Greenland and named it Crocker Land. In 1913, an expedition went looking and saw a huge island. On 27 April, its leader Donald MacMillan admitted it was a mirage." },
+    ],
+    learn: [
+      { step: "Named for a sorceress", body: "Fata Morgana is Italian for Morgan le Fay, King Arthur's enchantress half-sister. The name was first used for mirages seen over the Strait of Messina, near Sicily.", branches: ["Was King Arthur a real person?"] },
+      { step: "Where to see one", body: "They show up most often in polar regions, over cold water, but can happen almost anywhere with the right layers of air." },
+    ],
+    quiz: [
+      { q: "What causes a Fata Morgana?", options: ["Warm air sitting over cold air", "Volcanic ash", "Reflections from ice on the Moon"], answer: 0, why: "A temperature inversion bends light and distorts distant objects." },
+      { q: "Who is the mirage named after?", options: ["A Dutch captain", "Morgan le Fay", "A Greek sea goddess"], answer: 1, why: "Fata Morgana is the Italian name for Morgan le Fay." },
+    ],
+    sources: [
+      { label: "Fata Morgana (mirage), Wikipedia", url: "https://en.wikipedia.org/wiki/Fata_Morgana_(mirage)" },
+      { label: "Mirrors in the sky: the legend of the Flying Dutchman, Bureau of Meteorology", url: "https://media.bom.gov.au/social/blog/292/mirrors-in-the-sky-demystifying-the-legend-of-the-flying-dutchman/" },
+    ],
+  },
 ];

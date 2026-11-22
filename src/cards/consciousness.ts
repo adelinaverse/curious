@@ -354,4 +354,26 @@ export const consciousness: Card[] = [
       { label: "Terminal lucidity", url: "https://en.wikipedia.org/wiki/Terminal_lucidity" },
     ],
   },
+  {
+    id: "morphic-resonance",
+    theme: "consciousness",
+    truth: "speculative",
+    hook: "What if nature has a memory, and every living thing taps into it?",
+    body: "Biologist Rupert Sheldrake proposed that memory is built into nature itself. He calls it morphic resonance: similar patterns from the past shape the forms and habits of living things today. It is an intriguing idea, but it has no solid evidence behind it, and most scientists reject it.",
+    deeper: [
+      { title: "The book that stirred a storm", body: "Sheldrake set out the idea in A New Science of Life in 1981. That year, the journal Nature ran an editorial by John Maddox titled A book for burning?, calling it pseudo-science." },
+      { title: "Why scientists are wary", body: "Critics say the idea is too vague to test properly, and that experiments claiming to support it have design flaws. When others tested some of his related claims, such as dogs sensing when their owners are coming home, they found no support." },
+      { title: "A friendly bet", body: "Sheldrake and the biologist Wolpert made a wager about whether, by 1 May 2029, scientists will be able to predict how a living thing will turn out from its fertilised egg. The prize is a case of fine port." },
+    ],
+    learn: [
+      { step: "Who he is", body: "Sheldrake studied biology and biochemistry at Cambridge and earned a PhD there in 1968, working on how plants develop.", branches: ["Can one person send an image to another's mind?"] },
+      { step: "Why it appeals", body: "The idea offers a way to think about memory, instinct and connection that goes beyond genes and brains. That is part of why it still attracts interest, even without proof." },
+    ],
+    quiz: [
+      { q: "How do most scientists view morphic resonance?", options: ["As proven", "As unsupported by evidence", "As a branch of physics"], answer: 1, why: "It lacks mainstream acceptance and has been widely criticised for lacking evidence." },
+    ],
+    sources: [
+      { label: "Rupert Sheldrake, Wikipedia", url: "https://en.wikipedia.org/wiki/Rupert_Sheldrake" },
+    ],
+  },
 ];

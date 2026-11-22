@@ -18,6 +18,7 @@ import { unexplained } from './cards/unexplained';
 import { consciousness } from './cards/consciousness';
 import { sacred } from './cards/sacred';
 import { myths } from './cards/myths';
+import { ocean } from './cards/ocean';
 
 export * from './types';
 
@@ -30,6 +31,7 @@ export const themes: Theme[] = [
   { id: 'consciousness', name: 'Consciousness', line: 'The mind and what we can\'t explain yet', hue: 292 },
   { id: 'sacred', name: 'Sacred Science', line: 'Where pattern, sound and spirit meet', hue: 48 },
   { id: 'myths', name: 'Myths & Legends', line: 'Old stories, real roots', hue: 100 },
+  { id: 'ocean', name: 'Ocean Mysteries', line: 'The deep, the dark, the unknown', hue: 192 },
 ];
 
 export const truthLabels: Record<Truth, { name: string; meaning: string }> = {
@@ -47,6 +49,7 @@ export const cards: Card[] = [
   ...consciousness,
   ...sacred,
   ...myths,
+  ...ocean,
 ];
 
 export { realOrMyth } from './games/realOrMyth';

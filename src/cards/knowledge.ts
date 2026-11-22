@@ -342,4 +342,26 @@ export const knowledge: Card[] = [
       { label: "Nimrud lens", url: "https://en.wikipedia.org/wiki/Nimrud_lens" },
     ],
   },
+  {
+    id: "quipu",
+    theme: "knowledge",
+    truth: "established",
+    hook: "The Inca ran a huge empire using records made of knotted string.",
+    body: "The Inca had no writing as we know it. Instead they kept records on quipu, bundles of coloured cords tied with knots. The position and type of each knot stood for numbers in a base-ten system, and a missing knot meant zero.",
+    deeper: [
+      { title: "Keepers of the knots", body: "Specialists called khipu kamayuq made and read the cords, and remembered the stories that went with them. The job passed down through families." },
+      { title: "More than numbers?", body: "Some scholars think the knots and colours could also record key moments from traditional stories, and that quipu may have been moving towards written narrative." },
+      { title: "Lost records", body: "After the Spanish conquest, many quipu were hunted down and destroyed. Only several hundred survive today." },
+    ],
+    learn: [
+      { step: "Reading a knot", body: "Knots sat at different heights on a cord, like the columns in a written number. Values went up to the tens of thousands, and different kinds of knot had different meanings.", branches: ["The Maya invented zero"] },
+      { step: "Still in use", body: "Some Andean herders still use knotted cords to keep count of their animals." },
+    ],
+    quiz: [
+      { q: "On a quipu, what did a missing knot mean?", options: ["Zero", "Ten", "The end of a story"], answer: 0, why: "An empty position stood for zero in the base-ten system." },
+    ],
+    sources: [
+      { label: "Quipu, World History Encyclopedia", url: "https://www.worldhistory.org/Quipu/" },
+    ],
+  },
 ];
