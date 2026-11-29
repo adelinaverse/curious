@@ -363,4 +363,27 @@ export const unexplained: Card[] = [
       { label: "Mystery solved: sailing stones of Death Valley, National Park Service", url: "https://nps.gov/deva/learn/news/racetrack.htm" },
     ],
   },
+  {
+    id: "somerton-man",
+    theme: "unexplained",
+    truth: "debated",
+    hook: "A man found dead on an Australian beach in 1948 had a hidden scrap of paper that said 'it is ended'.",
+    body: "On 1 December 1948, a man was found dead on Somerton Beach near Adelaide, with no ID. Hidden in his waistband was a scrap reading 'Tamám Shud', torn from a copy of the Rubaiyat of Omar Khayyam. In 2022, researchers named him as Carl 'Charles' Webb using DNA, but authorities have not confirmed it, and how he died is still unknown.",
+    deeper: [
+      { title: "The code", body: "The matching book turned up in 1949. Under UV light, its back cover showed five lines of jumbled letters. Naval Intelligence thought the code unbreakable, and it remains unsolved." },
+      { title: "A phone number", body: "The book also held a phone number that led police to a nursing student, Jessica Thomson. Her connection to him is still unclear." },
+      { title: "The DNA trail", body: "Derek Abbott and Colleen Fitzpatrick used hair from a plaster death mask and a family tree of over 4,000 people to point to Webb, an electrical engineer from Melbourne born in 1905." },
+    ],
+    learn: [
+      { step: "What the words mean", body: "The phrase 'tamám shud' means 'finished' or 'it is ended'. Newspapers at the time misprinted it as 'Taman Shud'.", branches: ["Voynich manuscript"] },
+      { step: "Still open", body: "In 1958 the coroner wrote that he was unable to say how the man died. Poison was suspected but never proven." },
+    ],
+    quiz: [
+      { q: "Where was the 'Tamám Shud' scrap found?", options: ["In his shoe", "In a hidden pocket in his waistband", "In his hat"], answer: 1, why: "A pathologist found it sewn into a secret pocket." },
+      { q: "Is Carl Webb's identity officially confirmed?", options: ["Yes, by the coroner", "No, authorities have not verified it", "He was named in 1948"], answer: 1, why: "The 2022 identification has not yet been officially verified." },
+    ],
+    sources: [
+      { label: "The enduring mystery of the Somerton Man, Smithsonian", url: "https://www.smithsonianmag.com/history/the-enduring-mystery-somerton-man-one-of-australias-most-puzzling-cold-cases-50795611/" },
+    ],
+  },
 ];

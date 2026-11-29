@@ -368,4 +368,27 @@ export const history: Card[] = [
       { label: "Tollense valley battlefield, Wikipedia", url: "https://en.wikipedia.org/wiki/Tollense_valley_battlefield" },
     ],
   },
+  {
+    id: "dancing-plague-1518",
+    theme: "history",
+    truth: "debated",
+    hook: "In 1518, hundreds of people in Strasbourg danced for days and could not stop.",
+    body: "On 14 July 1518, a woman known as Frau Troffea began dancing in the street and kept going until she collapsed. Within a week more than 30 people had joined her, and within a month accounts speak of around 400. Historians agree it happened, but still argue about why.",
+    deeper: [
+      { title: "Did people die?", body: "Some accounts say several dancers died each day of exhaustion or heart failure. Others are less clear, so the death toll is uncertain." },
+      { title: "Poisoned bread?", body: "In the 1950s, Eugene Backman suggested ergot, a mould on rye. Historian John Waller doubts it, noting there were no reports of the gangrene ergot poisoning usually causes." },
+      { title: "A crisis of the mind", body: "In the 1980s, scholars proposed mass hysteria. Others point to the religious beliefs of the time, when people feared a saint's curse or divine punishment." },
+    ],
+    learn: [
+      { step: "How it ended", body: "In September 1518, the city council took the dancers to a shrine of St Vitus, and they were reportedly cured.", branches: ["Medieval beliefs about saints"] },
+      { step: "Written down at the time", body: "Several chronicle accounts from the period survive, which is why historians accept that the outbreak really happened." },
+    ],
+    quiz: [
+      { q: "Where did the dancing plague of 1518 happen?", options: ["Paris", "Strasbourg", "London"], answer: 1, why: "It broke out in Strasbourg in July 1518." },
+      { q: "Why do some historians doubt the ergot theory?", options: ["There were no reports of gangrene", "Rye did not exist then", "Nobody ate bread"], answer: 0, why: "Ergot poisoning usually causes gangrene, which was not reported." },
+    ],
+    sources: [
+      { label: "What was the dancing plague of 1518? National Geographic", url: "https://www.nationalgeographic.com/history/article/dancing-plague-of-1518-strasbourg-choreomania" },
+    ],
+  },
 ];

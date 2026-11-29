@@ -371,4 +371,29 @@ export const sacred: Card[] = [
       { label: "Subhash Kak, The solar numbers in Angkor Wat (arXiv)", url: "https://arxiv.org/pdf/physics/9811040" },
     ],
   },
+  {
+    id: "nautilus-not-golden",
+    theme: "sacred",
+    truth: "established",
+    hook: "The nautilus shell is the famous symbol of the golden ratio, but it does not follow it.",
+    body: "The nautilus grows in a beautiful logarithmic spiral, and it is often shown as a perfect golden spiral. When scientists measured real shells, the spiral roughly tripled in size each full turn. A golden spiral would grow about 6.85 times.",
+    deeper: [
+      { title: "Measured, not assumed", body: "Retired mathematician Clement Falbo measured shells at the California Academy of Sciences in 1999. His ratios ranged from 1.24 to 1.43, averaging about 1.33, not 1.618." },
+      { title: "Eighty shells", body: "Christopher Bartlett later measured 80 nautilus shells in the Smithsonian collection. The common chambered nautilus averaged about 1.31." },
+      { title: "Still sacred geometry", body: "The shell is still a true logarithmic spiral, a shape that keeps its form as it grows. It is just not the golden one." },
+    ],
+    learn: [
+      { step: "What a golden spiral is", body: "A golden spiral widens by the golden ratio, about 1.618, every quarter turn.", branches: ["Parthenon golden ratio", "Sunflower Fibonacci"] },
+      { step: "Why the myth spreads", body: "The shell looks so harmonious that people assume it must hide the most famous ratio. Measuring is the only way to know." },
+    ],
+    quiz: [
+      { q: "Roughly how much does a nautilus spiral grow per full turn?", options: ["About 3 times", "About 6.85 times", "About 10 times"], answer: 0, why: "Measurements show it roughly triples each turn." },
+      { q: "What kind of spiral is the nautilus shell?", options: ["A golden spiral", "A logarithmic spiral, but not golden", "Not a spiral at all"], answer: 1, why: "It is logarithmic, with a growth rate different from the golden ratio." },
+    ],
+    sources: [
+      { label: "Sea shell spirals, Science News", url: "https://www.sciencenews.org/article/sea-shell-spirals" },
+      { label: "Myth or math? Is the nautilus shell's golden ratio real? Science Friday", url: "https://www.sciencefriday.com/educational-resources/nautilus-shell-golden-ratio/" },
+      { label: "Bartlett, Nautilus spirals and the meta-golden ratio chi, Nexus Network Journal", url: "https://link.springer.com/10.1007/s00004-018-0419-3" },
+    ],
+  },
 ];

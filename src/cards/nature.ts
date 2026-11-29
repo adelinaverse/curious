@@ -358,4 +358,29 @@ export const nature: Card[] = [
       { label: "Migration of Arctic terns can reach 50,000 miles per year, Yale E360", url: "https://e360.yale.edu/digest/migration-of-arctic-terns-can-reach-50000-miles-per-year" },
     ],
   },
+  {
+    id: "spider-ballooning",
+    theme: "nature",
+    truth: "established",
+    hook: "Spiders can fly, and the electricity in the air may help them take off.",
+    body: "Many small spiders travel by 'ballooning': they stand on tiptoe, release silk threads and float away. Some have been found 4 kilometres up and hundreds of kilometres from home. In 2018, Bristol researchers showed that spiders respond to electric fields like those always present in the atmosphere, not just to wind.",
+    deeper: [
+      { title: "The experiment", body: "Erica Morley and Daniel Robert put spiders in a box with no wind and switched on an electric field. The spiders tiptoed and let out silk. When the field was switched off, they drifted down." },
+      { title: "How they sense it", body: "Fine sensing hairs called trichobothria moved when the field came on, which suggests the spiders can feel it." },
+      { title: "Darwin's puzzle", body: "Charles Darwin wondered how hundreds of spiders landed on the Beagle on a calm day far out at sea." },
+    ],
+    learn: [
+      { step: "Electricity in the sky", body: "On a clear day over flat ground, the air carries a natural electric field of roughly 120 volts per metre.", branches: ["How bees sense electric fields"] },
+      { step: "Wind still matters", body: "Spiders only seem to take off in light winds, below about 3 metres per second." },
+    ],
+    quiz: [
+      { q: "What did spiders do when the electric field was switched on?", options: ["Hid", "Tiptoed and released silk", "Spun webs"], answer: 1, why: "Tiptoeing is the stance spiders take before ballooning." },
+      { q: "How high have ballooning spiders been found?", options: ["4 metres", "400 metres", "4 kilometres"], answer: 2, why: "They have been found about 4 km up." },
+    ],
+    sources: [
+      { label: "Spiders go ballooning on electric fields, University of Bristol", url: "https://www.bristol.ac.uk/news/2018/july/spiders-electric-fields-.html" },
+      { label: "Electric fields elicit ballooning in spiders, Current Biology", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6065530" },
+      { label: "When spiders go airborne, it's electric, NPR", url: "https://www.npr.org/2018/07/05/626123698/when-spiders-go-airborne-it-s-electric-literally" },
+    ],
+  },
 ];

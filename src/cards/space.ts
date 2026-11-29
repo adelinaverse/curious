@@ -356,4 +356,29 @@ export const space: Card[] = [
       { label: "Venus is not Earth's closest neighbor, Physics Today", url: "https://physicstoday.aip.org/opinion/venus-is-not-earths-closest-neighbor" },
     ],
   },
+  {
+    id: "mars-blue-sunset",
+    theme: "space",
+    truth: "established",
+    hook: "On the red planet, sunsets are blue.",
+    body: "On 15 April 2015, NASA's Curiosity rover watched the Sun set over Gale Crater, and the glow around it was blue. Fine Martian dust lets blue light through slightly more easily than red, and keeps it close to the Sun's direction. The rest of the sky stays yellow to orange.",
+    deeper: [
+      { title: "The opposite of Earth", body: "Our sunsets look red because air molecules scatter blue light away. On Mars, the dust does the reverse near the Sun." },
+      { title: "A first", body: "It was the first sunset Curiosity saw in colour, taken with the left camera of its Mastcam over about seven minutes." },
+      { title: "In the scientist's words", body: "Mark Lemmon of Texas A&M said the very fine dust is just the right size for blue light to pass through more easily." },
+    ],
+    learn: [
+      { step: "Why skies have colour", body: "Sky colour comes from how particles scatter different colours of sunlight. Tiny gas molecules scatter blue most, which is why Earth's day sky is blue.", branches: ["Ancient sunlight"] },
+      { step: "Best at dusk", body: "The blue effect is strongest near sunset, when sunlight passes through the most dust." },
+    ],
+    quiz: [
+      { q: "Which rover photographed the blue sunset?", options: ["Spirit", "Curiosity", "Sojourner"], answer: 1, why: "Curiosity took the images in Gale Crater in 2015." },
+      { q: "What makes the Martian sunset blue?", options: ["Ice crystals", "Fine dust that lets blue light through", "The Sun is bluer seen from Mars"], answer: 1, why: "Fine dust particles let blue light pass more efficiently near the Sun." },
+    ],
+    sources: [
+      { label: "Sunset at Mars' Gale Crater, NASA Science", url: "https://science.nasa.gov/resource/sunset-at-mars-gale-crater-curiosity" },
+      { label: "Curiosity sees blue sunset on Mars, NASA SVS", url: "https://svs.gsfc.nasa.gov/11875" },
+      { label: "Curiosity rover sees blue on the red planet, Spaceflight Now", url: "https://spaceflightnow.com/2015/05/11/curiosity-rover-sees-blue-on-the-red-planet/" },
+    ],
+  },
 ];

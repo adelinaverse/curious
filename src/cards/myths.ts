@@ -421,4 +421,28 @@ export const myths: Card[] = [
       { label: "Mirrors in the sky: the legend of the Flying Dutchman, Bureau of Meteorology", url: "https://media.bom.gov.au/social/blog/292/mirrors-in-the-sky-demystifying-the-legend-of-the-flying-dutchman/" },
     ],
   },
+  {
+    id: "saint-nicholas",
+    theme: "myths",
+    truth: "established",
+    hook: "Santa Claus began as a bishop in what is now Turkey, about 1,700 years ago.",
+    body: "Saint Nicholas was probably bishop of Myra, near modern Demre in Turkey, in the 4th century. Little is known for certain about his life, but legends say he secretly gave gold to three poor girls so they could marry. Dutch settlers brought his feast as Sinterklaas to New Amsterdam, and in America he slowly became Santa Claus.",
+    deeper: [
+      { title: "His bones moved to Italy", body: "In 1087, Italian sailors took his supposed remains from Myra to Bari, where they rest in the Basilica of San Nicola." },
+      { title: "From wagon to sleigh", body: "In 1809, Washington Irving pictured him flying in a wagon. In 1823, Clement Clarke Moore's poem gave him a sleigh and eight tiny reindeer." },
+      { title: "A move to the North Pole", body: "Cartoonist Thomas Nast drew many famous Santa images, and in 1879 he was the first to place him at the North Pole." },
+    ],
+    learn: [
+      { step: "His feast day", body: "In the West, Saint Nicholas is honoured on 6 December. In the Dutch tradition, Sinterklaas arrived by boat on that day to leave gifts.", branches: ["Weekday gods"] },
+      { step: "Patron of many", body: "He is a patron saint of children, sailors and merchants, and of Russia and Greece." },
+    ],
+    quiz: [
+      { q: "Where was Saint Nicholas a bishop?", options: ["Myra, in modern Turkey", "Rome", "Lapland"], answer: 0, why: "He was probably bishop of Myra, near Demre." },
+      { q: "Who first put Santa at the North Pole?", options: ["Clement Clarke Moore", "Thomas Nast", "Washington Irving"], answer: 1, why: "Nast suggested the North Pole in 1879." },
+    ],
+    sources: [
+      { label: "St. Nicholas, Britannica", url: "https://www.britannica.com/biography/Saint-Nicholas" },
+      { label: "Who was St. Nicholas? History.com", url: "https://www.history.com/news/who-was-st-nicholas" },
+    ],
+  },
 ];

@@ -376,4 +376,27 @@ export const consciousness: Card[] = [
       { label: "Rupert Sheldrake, Wikipedia", url: "https://en.wikipedia.org/wiki/Rupert_Sheldrake" },
     ],
   },
+  {
+    id: "aphantasia",
+    theme: "consciousness",
+    truth: "established",
+    hook: "Some people have no mind's eye at all. When they imagine an apple, they see nothing.",
+    body: "Aphantasia is the inability to picture things in your mind on purpose. The name was coined in 2015 by neurologist Adam Zeman and colleagues, though Francis Galton noticed differences in mental imagery back in 1880. A 2022 study found about 0.8% of people cannot form mental images, and 3.9% have no imagery or only dim, vague images.",
+    deeper: [
+      { title: "The other extreme", body: "Hyperphantasia is the opposite: mental images so vivid they can feel almost like seeing." },
+      { title: "Famous examples", body: "Firefox co-creator Blake Ross wrote about his aphantasia in 2016. Pixar co-founder Ed Catmull has also described it." },
+      { title: "Born with it, or not", body: "Some people have it from birth. Others develop it after a brain injury or for psychological reasons." },
+    ],
+    learn: [
+      { step: "A spectrum", body: "Imagery seems to vary widely from person to person, from none at all to extremely vivid.", branches: ["Lucid dreaming"] },
+      { step: "Measuring it", body: "Researchers often use a questionnaire called the VVIQ, which asks people to rate how vivid their imagined scenes are." },
+    ],
+    quiz: [
+      { q: "What is aphantasia?", options: ["Fear of ghosts", "Being unable to picture images in the mind", "Seeing colours when hearing music"], answer: 1, why: "It is the inability to voluntarily visualise mental images." },
+      { q: "What is the opposite called?", options: ["Hyperphantasia", "Synaesthesia", "Blindsight"], answer: 0, why: "Hyperphantasia means extremely vivid mental imagery." },
+    ],
+    sources: [
+      { label: "Aphantasia, Wikipedia", url: "https://en.wikipedia.org/wiki/Aphantasia" },
+    ],
+  },
 ];

@@ -364,4 +364,26 @@ export const knowledge: Card[] = [
       { label: "Quipu, World History Encyclopedia", url: "https://www.worldhistory.org/Quipu/" },
     ],
   },
+  {
+    id: "yakhchal",
+    theme: "knowledge",
+    truth: "established",
+    hook: "In the deserts of Iran, people made ice in winter and kept it all through the summer.",
+    body: "Across Iran, people built yakhchals, special stores for ice. On winter nights, they let fresh water from an underground canal into a shallow pond, where it froze. The ice was cut, packed into the store and used in the hot summer for food and cold drinks.",
+    deeper: [
+      { title: "A wall against the sun", body: "A tall wall shaded the freezing pond, shielding it from the low winter sun so the ice could form and last." },
+      { title: "Clever materials", body: "The buildings used local adobe, a mix of mud with binders such as animal hair and egg white." },
+    ],
+    learn: [
+      { step: "The qanat", body: "Water came from a qanat, a fresh water canal that carried water to the site.", branches: ["Ancient water engineering"] },
+      { step: "Ice from the mountains too", body: "Where winters were not cold enough to freeze a pond, ice and snow could be brought in from nearby mountains and stored the same way." },
+    ],
+    quiz: [
+      { q: "Where did the water for the ice pond come from?", options: ["The sea", "A qanat canal", "Melted snow from roofs"], answer: 1, why: "Each night the pond was filled from a qanat." },
+      { q: "What was the shade wall for?", options: ["Keeping out thieves", "Blocking the winter sun from the pond", "Holding up the dome"], answer: 1, why: "It shielded the ice pond from the low winter sun." },
+    ],
+    sources: [
+      { label: "Yakhchal, Stony Brook University", url: "https://www.stonybrook.edu/commcms/nacil/Iran/architecture/yakhchaal.php" },
+    ],
+  },
 ];
